@@ -21,7 +21,7 @@
   --loadbar-color: color-mix(in srgb, var(--zen-primary-color), white 60%);
   --loadbar-muted-color: var(--mod-anotherloadbar-mutedcolor, orangered);
   --loadbar-thickness: var(--mod-anotherloadbar-thickness, 4px);
-  --loadbar-glow: 0 0 10px var(--loadbar-color), 0 1px 3px rgba(0, 0, 0, 0.35);
+  --loadbar-glow: 0 0 4px color-mix(in srgb, var(--loadbar-color), transparent 50%), 0 1px 2px rgba(0, 0, 0, 0.25);
 }
 
 /* Better: keep the accent's hue and only raise its lightness when it's dark */
