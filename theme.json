@@ -3,15 +3,24 @@
   "name": "Another Zen Load Bar",
   "description": "A thin loading bar along the top of the page that steps forward as the page loads, plus a mute indicator. Works in every toolbar layout. Based on Load Bar by Tanay-Kar.",
   "homepage": "https://github.com/TaouMou/another-zen-load-bar",
+  "js": true,
+  "supportsUnload": true,
+  "scripts": {
+    "sitecolor.uc.mjs": {
+      "name": "Website color",
+      "description": "Lets the bar match the main color of the website's icon.",
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
   "style": {
     "chrome": "https://raw.githubusercontent.com/TaouMou/another-zen-load-bar/main/chrome.css"
   },
   "readme": "https://raw.githubusercontent.com/TaouMou/another-zen-load-bar/main/README.md",
   "preferences": "https://raw.githubusercontent.com/TaouMou/another-zen-load-bar/main/preferences.json",
   "author": "TaouMou",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "tags": ["Animation"],
   "createdAt": "2026-10-31",
-  "updatedAt": "2026-12-25T17:09:35Z",
+  "updatedAt": "2026-12-25T17:15:39Z",
   "fork": ["zen"]
 }

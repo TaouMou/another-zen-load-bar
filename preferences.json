@@ -1,5 +1,11 @@
 [
   {
+    "property": "mod.anotherloadbar.matchsite",
+    "label": "Match the website's color (needs JS from unofficial sources allowed in Sine)",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
     "property": "mod.anotherloadbar.usecustomcolor",
     "label": "Use a custom color instead of the Zen theme color",
     "type": "checkbox",
