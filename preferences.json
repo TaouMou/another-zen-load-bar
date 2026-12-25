@@ -18,10 +18,16 @@
     "defaultValue": "4px"
   },
   {
-    "property": "mod.anotherloadbar.hideglow",
-    "label": "Hide the glow around the bar",
-    "type": "checkbox",
-    "defaultValue": false
+    "property": "mod.anotherloadbar.halo",
+    "label": "Halo around the bar",
+    "type": "dropdown",
+    "placeholder": false,
+    "defaultValue": "small",
+    "options": [
+      { "label": "Small halo", "value": "small" },
+      { "label": "Shadow only", "value": "shadow" },
+      { "label": "None", "value": "none" }
+    ]
   },
   {
     "property": "mod.anotherloadbar.hidemuteindicator",
